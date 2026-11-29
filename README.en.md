@@ -139,3 +139,7 @@ The controller needs SSH/HTTP access to all targets; peers must reach each other
 The [documentation index](docs/README.en.md) covers all topics and historical studies. Start with [examples](docs/EXAMPLES.en.md), [source modes/failures](docs/SOURCE-MODES.en.md) or the [developer guide](docs/DEVELOPMENT.en.md). Studies record their measured versions and limits, not a speed guarantee at every scale. Release changes belong in [CHANGELOG](CHANGELOG.md).
 
 Only main is maintained; all features ship in the same executable. Builds need Go 1.26+ with vendored dependencies. See the developer guide for build, validation, compatibility and release procedures.
+
+## License
+
+This project is licensed under the [Apache License 2.0](LICENSE).

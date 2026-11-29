@@ -139,3 +139,7 @@ watch 中的 VERIFYING LOCAL 表示正在验证已有内容，已验证分块可
 [文档索引](docs/README.md) 包含全部主题及历史测试报告。按需阅读[完整示例](docs/EXAMPLES.zh-CN.md)、[来源与节点故障](docs/SOURCE-MODES.zh-CN.md)、[开发指南](docs/DEVELOPMENT.zh-CN.md)。性能报告记录其测量版本和限制，不代表任何规模下的速度保证；版本变化见 [CHANGELOG](CHANGELOG.md)。
 
 仓库只维护 `main`，同一个程序包含所有功能。构建需 Go 1.26+，依赖已 vendor；编译、测试、协议兼容和发布流程见开发指南。
+
+## 许可证
+
+项目采用 [Apache-2.0](LICENSE)。
